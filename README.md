@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi 👋, I'm Priyanka S V
 
-<!--
-**priyanka080506/priyanka080506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student at SJCE Mysuru
 
-Here are some ideas to get you started:
+💻 Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Data Structures & Algorithms
+- Python
+- AI/ML
+
+🚀 Building:
+- Full Stack Projects
+- AI Projects
+
+🎯 Goal:
+To become a Software Engineer and AI Engineer
+
+---
+
+## 🛠 Tech Stack
+
+HTML | CSS | JavaScript
+Node.js | Express.js
+MySQL
+Java
+Python
+Git & GitHub
+
+---
+
+## 📂 Featured Projects
+
+### ❤️ Cardiovascular Disease Prediction
+Machine Learning project for predicting heart disease risk.
+
+### 💰 SmartSpend
+Expense tracking and budget management application.
+
+### 🌐 Personal Portfolio
+Portfolio website built using HTML, CSS and JavaScript.
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: Your LinkedIn URL
+
+Email: yourmail@gmail.com
