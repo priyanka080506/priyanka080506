@@ -13,7 +13,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 </p>
 
 <p align="center">
-💼 TCS Digital Offer Holder | 🚀 Building Real-World Projects
+🚀 Building Real-World Projects
 </p>
 
 <p align="center">
@@ -25,7 +25,6 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 ## 👩‍💻 About Me
 
 - 🎓 BE Computer Science Engineering Student at SJCE Mysuru
-- 💼 Secured TCS Digital Offer
 - 🌱 Currently Learning AI/ML and Advanced DSA
 - 🚀 Building Full Stack and AI-Based Projects
 - 🎯 Goal: Become a Software Engineer and AI Engineer
@@ -35,7 +34,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 📄 Resume
 
-<a href="YOUR_RESUME_LINK" target="_blank">
+<a href="https://drive.google.com/file/d/19N5tVS08X9Ls2gEJzY3NCMh726DEJnwL/view?usp=drive_link" target="_blank">
 <img src="https://img.shields.io/badge/View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white">
 </a>
 
@@ -126,7 +125,6 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 🏆 Achievements
 
-- 🏅 TCS Digital Offer Holder
 - 🏅 Solved 120+ Problems on LeetCode
 - 🏅 Hackaura Hackathon Finalist
 - 🏅 Smart India Hackathon Participant
@@ -155,7 +153,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 🌐 Connect With Me
 
-<a href="YOUR_LINKEDIN_LINK">
+<a href="www.linkedin.com/in/priyanka-s-v-147488292">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
