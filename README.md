@@ -135,7 +135,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 📊 GitHub Statistics
 
-![Priyanka's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyanka080506&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&theme=tokyonight)
 
 ---
 
@@ -147,13 +147,13 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&langs_count=8)
 
 ---
 
 ## 🌐 Connect With Me
 
-<a href="www.linkedin.com/in/priyanka-s-v-147488292">
+<a href="https://www.linkedin.com/in/priyanka-s-v-147488292/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
