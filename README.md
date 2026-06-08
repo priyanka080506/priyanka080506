@@ -2,48 +2,73 @@
 
 🎓 Computer Science Engineering Student at SJCE Mysuru
 
-💻 Full Stack Developer
+💻 Full Stack Developer | Problem Solver
 
-🌱 Currently learning:
-- Data Structures & Algorithms
-- Python
-- AI/ML
+🌱 Currently Learning
+- AI / Machine Learning
 
-🚀 Building:
-- Full Stack Projects
-- AI Projects
+🎯 Career Goal
+Software Engineer focused on Backend Development and AI-driven Applications
 
-🎯 Goal:
-To become a Software Engineer and AI Engineer
+📄 Resume
+[View My Resume](https://docs.google.com/document/d/1QR6cmAnf5ufWZN1AMp9uiPNglx6i-Sbg/edit?usp=drive_link&ouid=115321613499366091615&rtpof=true&sd=true)
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Featured Projects
 
-HTML | CSS | JavaScript
-Node.js | Express.js
-MySQL
-Java
-Python
-Git & GitHub
+### 💰 SmartSpend – Intelligent Expense Analytics System
+Java, Node.js, SQL, DSA
+
+- Expense analytics platform
+- LRU Cache implementation
+- O(1) cache operations
+- REST APIs
+- Optimized database performance
+
+### 🛡️ SheSecure – AI Powered Women Safety Platform
+MERN, Databricks
+
+- Real-time SOS alerts
+- AI chatbot
+- Safety prediction system
+- Scalable backend APIs
+
+### 🎓 EduShield – AI Student Dropout Prediction System
+Python, Flask
+
+- Machine Learning based prediction
+- Random Forest model
+- Flask APIs
+- Databricks integration
+- Risk analysis dashboard
 
 ---
 
-## 📂 Featured Projects
+## 🛠️ Tech Stack
 
-### ❤️ Cardiovascular Disease Prediction
-Machine Learning project for predicting heart disease risk.
+Java • Python • JavaScript • SQL
 
-### 💰 SmartSpend
-Expense tracking and budget management application.
+React.js • Node.js • Express.js • Flask
 
-### 🌐 Personal Portfolio
-Portfolio website built using HTML, CSS and JavaScript.
+MySQL • Docker • Git • GitHub • Linux
+
+REST APIs • Databricks • AWS Basics
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Stats
 
-LinkedIn: Your LinkedIn URL
+![Priyanka's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
 
-Email: yourmail@gmail.com
+## 🔥 Streak Stats
+
+(Your streak card)
+
+## 🌐 Connect With Me
+
+LinkedIn: www.linkedin.com/in/priyanka-s-v-147488292
+
+Email: p79312227@gmail.com
+
+GitHub: github.com/priyanka080506
