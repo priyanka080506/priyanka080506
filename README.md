@@ -59,7 +59,7 @@ REST APIs • Databricks • AWS Basics
 
 ## 📊 GitHub Stats
 
-![Priyanka's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+![Priyanka's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyanka080506&show_icons=true)
 
 ## 🔥 Streak Stats
 
@@ -71,4 +71,4 @@ LinkedIn: www.linkedin.com/in/priyanka-s-v-147488292
 
 Email: p79312227@gmail.com
 
-GitHub: github.com/priyanka080506
+GitHub: https://github.com/priyanka080506/priyanka080506/tree/main
