@@ -135,7 +135,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&theme=tokyonight)
+![Priyanka's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=priyanka080506&show_icons=true&theme=tokyonight)
 
 ---
 
@@ -147,7 +147,7 @@ Backend Developer | Full Stack Developer | AI/ML Enthusiast
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&langs_count=8)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=priyanka080506&layout=compact&theme=tokyonight)
 
 ---
 
